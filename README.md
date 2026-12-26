@@ -1,6 +1,6 @@
 # Shadow Protocol: Blacksite
 
-![Shadow Protocol: Blacksite — Main Menu](docs/media/screenshots/01_main_menu_720p.png)
+![Shadow Protocol: Blacksite â€” Main Menu](docs/media/screenshots/01_main_menu_720p.png)
 
 > A first-person tactical stealth-action campaign set inside **Blacksite-07**, a classified underground research facility. Built with **Unity 6.6 (URP)** and **C#** for **Windows x64**.
 
@@ -14,13 +14,13 @@
 
 In *Shadow Protocol: Blacksite*, you play as operative **Raven**, guided remotely by handler **Echo**, tasked with infiltrating the subterranean **Blacksite-07** complex and uncovering the truth behind **Project Lazarus**. Choose between stealth, direct combat, or hybrid tactics across five interconnected sectors featuring surveillance cameras, keycard clearances, circuit routing puzzles, voiced radio dialogue, and adaptive music.
 
-*(Intended campaign duration: ~25–40 minutes.)*
+*(Intended campaign duration: ~25â€“40 minutes.)*
 
 ---
 
 ## Key Features
 
-- **Five-Level Narrative Campaign:** *Ground Infiltration* → *B1 Security Sector* → *B2 Research Laboratories* → *B3 Blacksite Core* → *B4 Emergency Extraction*.
+- **Five-Level Narrative Campaign:** *Ground Infiltration* â†’ *B1 Security Sector* â†’ *B2 Research Laboratories* â†’ *B3 Blacksite Core* â†’ *B4 Emergency Extraction*.
 - **Tactical Stealth & Combat:** Crouch/stealth traversal, ADS, recoil, reload, suppressor toggle, fire modes, silent takedowns, distraction throws, and **6 custom weapon models**.
 - **Enemy AI & Security Systems:** **91 permanent enemies** across three archetypes (`52` Standard, `21` Heavy, `18` Elite), **28 security cameras**, sector alert propagation, alarm/lockdown states, and hacking interactions.
 - **Interactive Security Puzzles:** Keypads, circuit routing matrices, power restoration, decryption terminals, and credential-gated elevators.
@@ -33,11 +33,11 @@ In *Shadow Protocol: Blacksite*, you play as operative **Raven**, guided remotel
 
 ## Screenshots
 
-| Main Menu (`1280×720`) | Ground Infiltration (`1280×720`, Native `RS=1.00`) |
+| Main Menu (`1280Ã—720`) | Ground Infiltration (`1280Ã—720`, Native `RS=1.00`) |
 |---|---|
 | ![Main Menu](docs/media/screenshots/01_main_menu_720p.png) | ![Ground Infiltration 720p](docs/media/screenshots/02_ground_infiltration_720p.png) |
 
-| Ground Infiltration (`1920×1080`, Native `RS=1.00`) | B3 Blacksite Core Combat (`1280×720`) |
+| Ground Infiltration (`1920Ã—1080`, Native `RS=1.00`) | B3 Blacksite Core Combat (`1280Ã—720`) |
 |---|---|
 | ![Ground Infiltration 1080p](docs/media/screenshots/03_ground_infiltration_1080p.png) | ![Blacksite Core Combat](docs/media/screenshots/04_blacksite_core_combat.png) |
 
@@ -74,14 +74,14 @@ Verified on **Windows 11**, **ASUS VivoBook 16** (`Intel Core i5-12500H`, `Intel
 
 | Level / Resolution | Average FPS | 1% Low FPS |
 |---|---:|---:|
-| Ground Infiltration (`1280×720`) | `127.9` | `78.8` |
-| B1 Security Sector (`1280×720`) | `119.5` | `79.4` |
-| B2 Research Laboratories (`1280×720`) | `111.4` | `62.5` |
-| B3 Blacksite Core (`1280×720`) | `107.3` | `46.3` |
-| B4 Emergency Extraction (`1280×720`) | `108.7` | `60.5` |
-| Ground Infiltration (`1920×1080`) | `64.7` | `53.2` |
+| Ground Infiltration (`1280Ã—720`) | `127.9` | `78.8` |
+| B1 Security Sector (`1280Ã—720`) | `119.5` | `79.4` |
+| B2 Research Laboratories (`1280Ã—720`) | `111.4` | `62.5` |
+| B3 Blacksite Core (`1280Ã—720`) | `107.3` | `46.3` |
+| B4 Emergency Extraction (`1280Ã—720`) | `108.7` | `60.5` |
+| Ground Infiltration (`1920Ã—1080`) | `64.7` | `53.2` |
 
-*Measurements are from the Windows x64 standalone Development profiling build (`~512–972 MiB` working set). Untested hardware is not guaranteed.*
+*Measurements are from the Windows x64 standalone Development profiling build (`~512â€“972 MiB` working set). Untested hardware is not guaranteed.*
 
 ---
 
@@ -96,15 +96,17 @@ Verified on **Windows 11**, **ASUS VivoBook 16** (`Intel Core i5-12500H`, `Intel
 
 ## Credits & Licensing
 
-- **[CREDITS.md](CREDITS.md)** — Complete developer, music, voice, 3D model, and SFX credits.
-- **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)** — Compiled-game distribution and third-party asset licence summary.
-- **[CHANGELOG.md](CHANGELOG.md)** & **[RELEASE_NOTES.md](RELEASE_NOTES.md)** — Version history and player notes.
+- **[CREDITS.md](CREDITS.md)** â€” Complete developer, music, voice, 3D model, and SFX credits.
+- **[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)** â€” Compiled-game distribution and third-party asset licence summary.
+- **[CHANGELOG.md](CHANGELOG.md)** & **[RELEASE_NOTES.md](RELEASE_NOTES.md)** â€” Version history and player notes.
 - *Distribution note:* **AR-47** (`CC BY-NC 4.0`) restricts distribution to **free, non-commercial personal use only**. All proprietary project materials remain copyright of the developer; third-party assets remain subject to their respective licences.
 
 ---
 
 ## Developer
 
-**Nagavishnu Karthik B S**
+**Nagavishnu Karthik B S** â€” *Independent Game Developer*
+- Email: [nagavishnukarthikbs@gmail.com](mailto:nagavishnukarthikbs@gmail.com)
+- LinkedIn: [linkedin.com/in/naga-vishnu-karthik-b-s](https://www.linkedin.com/in/naga-vishnu-karthik-b-s)
 - GitHub: [github.com/nagavishnu-05](https://github.com/nagavishnu-05)
-- Portfolio: [nvk-portfolio.vercel.app](https://nvk-portfolio.vercel.app/)
+- Portfolio: [vish-portfolio-xi.vercel.app](https://vish-portfolio-xi.vercel.app/)
